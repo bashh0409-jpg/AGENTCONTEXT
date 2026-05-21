@@ -1,0 +1,9 @@
+{
+  "name": "@agent-context/docs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Docs are markdown in /docs — no build step'",
+    "dev": "echo 'See /docs/getting-started.md'"
+  }
+}

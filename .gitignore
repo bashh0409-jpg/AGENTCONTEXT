@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.turbo/
+.cursor/
+.agent/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+*.db
+*.db-journal
+coverage/
+.env
+.env.local
+.env.*.local

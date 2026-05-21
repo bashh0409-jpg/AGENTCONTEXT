@@ -1,0 +1,30 @@
+{
+  "name": "@agent-context/cli",
+  "version": "0.1.0",
+  "description": "CLI for AgentContext",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "agent-context": "./dist/cli.js"
+  },
+  "main": "./dist/cli.js",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@agent-context/agent-adapters": "workspace:*",
+    "@agent-context/shared": "workspace:*",
+    "agent-context": "workspace:*",
+    "commander": "^12.1.0",
+    "ora": "^8.1.1",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  }
+}
